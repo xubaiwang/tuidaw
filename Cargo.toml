@@ -1,0 +1,10 @@
+[package]
+name = "try-cpal"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.99"
+cpal = "0.16.0"
+ratatui = "0.29.0"
+ringbuf = "0.4.8"
